@@ -57,11 +57,11 @@ function showLastRefreshTime() {
 }
 
 function levelForPercent(percent) {
-  if (percent < 50) {
+  if (percent < 20) {
     return "low";
   }
 
-  if (percent < 70) {
+  if (percent < 50) {
     return "medium";
   }
 
